@@ -39,3 +39,6 @@ build/
 .env
 *.env
 application-secrets.yml
+
+### claude ###
+CLAUDE.md
